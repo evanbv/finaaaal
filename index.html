@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evan Profile</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+            font-family: Arial, sans-serif;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            border-radius: 20px;
+            text-align: center;
+            padding: 30px;
+            width: 330px;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid white;
+        }
+        h1 {
+            color: white;
+            margin: 15px 0 5px;
+        }
+        p {
+            color: #ddd;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .social-icons a {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 15px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: 0.3s;
+            box-shadow: 0 0 10px rgba(255,255,255,0.1);
+        }
+        .social-icons a:hover {
+            transform: scale(1.2);
+            box-shadow: 0 0 20px rgba(255,255,255,0.4);
+            background: rgba(255, 255, 255, 0.15);
+        }
+        .social-icons img {
+            width: 26px;
+            height: 26px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="image01.jpg" alt="Profile" class="profile-img">
+        <h1>Evan</h1>
+        <p>text me...</p>
+        <div class="social-icons">
+            <a href="https://instagram.com/e1_bavi" target="_blank"><img src="instagram_modern.png" alt="Instagram"></a>
+            <a href="https://t.me/E1_Bavi" target="_blank"><img src="telegram_modern.png" alt="Telegram"></a>
+            <a href="https://wa.me/989372604273" target="_blank"><img src="whatsapp_modern.png" alt="WhatsApp"></a>
+            <a href="tel:+989372604273" target="_blank"><img src="phone_modern.png" alt="Phone"></a>
+        </div>
+    </div>
+</body>
+</html>
